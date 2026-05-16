@@ -1,0 +1,8 @@
+{
+  "name": "Vanguard Cargo Mission Control",
+  "description": "Industrial-grade logistics intelligence platform featuring real-time tracking, predictive analytics, and fleet orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
